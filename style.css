@@ -1,0 +1,278 @@
+@charset "UTF-8";
+/*
+    Template: swell
+    Theme Name: SWELL CHILD
+    Theme URI: https://swell-theme.com/
+    Description: SWELLの子テーマ
+    Version: 1.0.0
+    Author: LOOS WEB STUDIO
+    Author URI: https://loos-web-studio.com/
+
+    License: GNU General Public License
+    License URI: http://www.gnu.org/licenses/gpl.html
+*/
+
+
+
+/* ============================================================
+   共通：ホバー挙動（2種類）
+============================================================ */
+
+.hover-lift {
+	display: inline-block;
+	transition: transform 0.2s ease;
+}
+.hover-lift:hover {
+	transform: translateY(-3px);
+}
+
+.hover-shift {
+	display: inline-block;
+	transition: transform 0.2s ease;
+}
+.hover-shift:hover {
+	transform: translateX(4px);
+}
+
+.dot-item {
+	position: relative;
+	padding-left: 14px;
+}
+
+.dot-item::before {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 0;
+	background-color: #e6b9a9;
+	border-radius: 3px;
+	width: 6px;
+	height: 6px;
+	transform: translateY(-50%);
+}
+
+
+
+/* ============================================================
+   ヘッダー
+============================================================ */
+
+.l-header .l-header__inner {
+	padding: 24px 38px;
+}
+
+.l-header__logo {
+    display: inline-block;
+	transition: transform 0.2s ease;
+}
+
+.l-header__logo:hover {
+	transform: translateY(-3px);
+}
+
+/* グローバルナビ：SWELL自動生成のためクラスを付けられず、セレクタで指定 */
+.c-gnav > li {
+	position: relative;
+	padding-left: 12px;
+	font-weight: bold;
+	transition: transform 0.2s ease;
+}
+
+.c-gnav > li::before {
+	content: "";
+	position: absolute;
+	top: 50%;
+	left: 0;
+	background-color: rgb(230, 185, 169);
+	border-radius: 3px;
+	width: 6px;
+	height: 6px;
+	transform: translateY(-50%);
+}
+
+.c-gnav > li:hover > a,
+.c-gnav > .-current > a {
+	background: none;
+}
+
+.c-gnav > li:hover,
+.c-gnav > .-current {
+	transform: translateY(-3px);
+}
+
+/* ============================================================
+   ボタンブロック（swell-block-button）の見た目調整
+============================================================ */
+
+.is-style-btn_normal a,
+.is-style-btn_shiny a {
+	box-shadow: none;
+	transition: transform 0.2s ease;
+}
+.is-style-btn_normal a:hover {
+	box-shadow: none;
+}
+
+.yn-btn {
+	display: inline-block;
+	padding: 10px 20px;
+	border-radius: 30px;
+	font-size: 0.9em;
+	font-weight: bold;
+	text-decoration: none;
+	white-space: nowrap;
+    background-color: #67270C;
+}
+
+.yn-btn__cta {
+	display: inline-block;
+	padding: 12px 24px;
+	border-radius: 30px;
+	font-weight: bold;
+	text-decoration: none;
+	white-space: nowrap;
+    background-color: #e6b9a9;
+	border: 3px solid #e6b9a9;
+	transition: transform 0.5s ease;
+}
+
+.yn-btn__cta:hover {
+    background-color: #fff;
+}
+
+.yn-btn__cta_ft {
+	display: inline-block;
+	padding: 12px 24px;
+	border-radius: 30px;
+	font-weight: bold;
+	text-decoration: none;
+	white-space: nowrap;
+    background-color: #e6b9a9;
+	border: 3px solid #e6b9a9;
+	color: #67270C;
+	transition: transform 0.5s ease;
+}
+
+.yn-btn__cta_ft:hover {
+    background-color: #fff;
+}
+
+.yn-btn__white {
+	display: inline-block;
+	padding: 10px 20px;
+	border-radius: 30px;
+	font-size: 0.9em;
+	font-weight: bold;
+	text-decoration: none;
+	white-space: nowrap;
+    background-color: #fff;
+}
+
+.yn-btn__border {
+	display: inline-block;
+	border: 3px solid #fff;
+	color: #fff;
+	padding: 4px 24px;
+	border-radius: 30px;
+	text-decoration: none;
+	font-size: 0.9em;
+}
+
+/* ============================================================
+   フッター
+============================================================ */
+
+.yn-footer {
+	padding: 2rem 0;
+	color: #fff;
+}
+
+.yn-footer__divider {
+	border: none;
+	border-top: 2px solid #fff;
+	margin: 0 0 32px;
+}
+
+/* フッターナビ：wp_nav_menuの自動生成のためセレクタで指定 */
+.yn-footer__nav-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 28px;
+	list-style: none;
+	padding: 0;
+	margin: 0 0 36px;
+	font-weight: bold;
+    position: relative;
+}
+
+.yn-footer__nav-list a {
+	transition: transform 0.2s ease;
+}
+.yn-footer__nav-list a:hover {
+	transform: translateY(-3px);
+}
+
+.yn-footer__info {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 32px;
+	margin: 0 auto;
+}
+
+.yn-footer__addr-name {
+	font-size: 1.5em;
+	font-weight: bold;
+	margin: 0 0 12px;
+}
+
+.yn-footer__addr-txt {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	flex-wrap: wrap;
+}
+.yn-footer__addr-txt p {
+	margin: 0;
+}
+
+.yn-footer__contact-ttl {
+	font-size: 0.85em;
+	margin: 0 0 6px;
+}
+
+.yn-footer__telnum {
+	font-size: 1.5em;
+	font-weight: bold;
+	color: #fff;
+	text-decoration: none;
+}
+
+.yn-footer__small {
+	font-size: 0.8em;
+	opacity: 0.7;
+	margin-right: 4px;
+}
+
+.yn-footer__copy {
+	font-size: 0.8em;
+	opacity: 0.6;
+	margin-top: 20px;
+}
+
+/* SWELL標準のコピーライト表示は使わない（独自HTMLに置き換えたため） */
+.l-footer__foot {
+	display: none;
+}
+
+/* レスポンシブ：スマホ幅ではフッターを縦並びに */
+@media screen and (max-width: 600px) {
+	.yn-footer__info {
+		flex-direction: column;
+		text-align: center;
+	}
+	.yn-footer__nav-list {
+		flex-direction: column;
+		align-items: center;
+	}
+}
